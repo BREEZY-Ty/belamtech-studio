@@ -1,22 +1,28 @@
 BELAMTECH STUDIO WEBSITE
 
-DEPLOY TO VERCEL (FREE)
-1. Extract this ZIP.
-2. Create a new GitHub repository and upload all files in this folder to the repository root.
-3. In Vercel, choose Add New > Project, import the GitHub repository, and deploy with the default settings. No build command is needed; this is a static website.
-4. Open the deployed URL and test the pages.
+PROJECT
+A static company website for Belamtech Studio, covering both the studio's own products and services offered to clients.
+
+DEPLOYMENT
+The website is designed for static hosting on Vercel. No build command is required.
+
+FILES
+- index.html: company homepage, services, products and contact
+- styles.css: visual design and responsive layout
+- script.js: navigation behavior and optional app link configuration
+- privacy-policy.html: shared draft policy for Quran Player editions with identical data practices
+- privacy-quran.html: legacy URL redirect to the shared Quran Player policy
+- privacy-dhikra.html: retained separately as an older, incomplete Dhikra policy draft; do not use the Quran Player policy for Dhikra unless its data practices are verified to be identical
+- vercel.json: static routing configuration
 
 BEFORE PUBLISHING
-- Replace YOUR_CONTACT_EMAIL in index.html with your real support email (also update mailto:).
-- Add the real Google Play URLs in script.js in playLinks.dhikra and playLinks.quran.
-- Update the app availability labels once the apps are published.
-- Complete both privacy pages: replace every [ADD ...] placeholder and describe actual app behavior and all SDKs/permissions. These are templates, not ready-to-publish legal policies.
-- If an app supports account creation, add a working account deletion request page/URL and link it in the policy and Play Console.
+1. Review the shared Quran Player privacy policy against every released app build, SDK, permission, data flow, audio host and Google Play Data safety form. It is a draft until verified.
+2. Add real Google Play links for each published reciter edition. Do not use placeholder links in a live listing.
+3. Confirm that every Quran Player edition using the shared policy has the same privacy practices. Apps with different SDKs or data flows need a separate disclosure or an updated policy.
+4. The public contact email is hello@belamtech.dev.
 
 EDITING
-- Main website: index.html
-- Design: styles.css
-- Google Play links and mobile menu: script.js
-- Privacy policies: privacy-dhikra.html and privacy-quran.html
-
-The website is static and can be hosted on Vercel's free Hobby plan, subject to Vercel's current plan terms.
+- Homepage: index.html
+- Styles: styles.css
+- Navigation and Play links: script.js
+- Shared Quran Player privacy policy: privacy-policy.html

@@ -3,3 +3,29 @@
 @media(max-width:430px){.hero h1{font-size:46px;letter-spacing:-2.7px}.hero-actions{gap:17px;flex-wrap:wrap}.hero-art{height:340px}.phone{transform:scale(.88) translate(35px,-3px) rotate(7deg)}.phone-back{transform:scale(.88) translate(-73px,18px) rotate(-11deg)}.floating-card{left:3%;bottom:40px}.section-heading h2,.contact-section h2{font-size:39px}.visual-quote{font-size:31px}.ticker{font-size:7px;letter-spacing:1px}.ticker i{font-size:12px}.app-visual{height:220px}.footer-links{gap:14px}}
 
 .policy{max-width:850px;margin:70px auto 100px;padding:0 28px}.back{display:inline-block;color:#52715d;font-size:12px;margin-bottom:45px}.policy h1{font:600 54px Manrope,sans-serif;letter-spacing:-2px;margin:15px 0 5px}.policy-intro{font:italic 21px Georgia,serif;color:#64816a}.policy h2{font:700 19px Manrope,sans-serif;margin:35px 0 10px;color:#2f5748}.policy p{font-size:14px;line-height:1.85;color:#5f6f64}.notice{margin:28px 0;padding:20px 22px;border-left:3px solid #a5b99d;background:#eaf0e7;color:#536b59;font-size:13px;line-height:1.7;border-radius:0 10px 10px 0}.policy .eyebrow{margin-top:10px}@media(max-width:600px){.policy{margin:45px auto 70px}.policy h1{font-size:43px}}
+/* Expanded company website sections */
+.services-section,.products-section{padding:105px 9%;}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px;}
+.service-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:27px 23px;min-height:250px;box-shadow:0 8px 30px rgba(47,87,72,.035);}
+.service-icon{width:46px;height:46px;border-radius:14px;background:#eaf0e7;color:#2f5748;display:grid;place-items:center;font-size:23px;margin-bottom:24px;}
+.service-index{font-size:9px;letter-spacing:1.7px;color:#829486;font-weight:700;margin-bottom:10px;}
+.service-card h3{font:700 18px Manrope,sans-serif;color:#2f5748;line-height:1.35;margin:0 0 12px;}
+.service-card p,.product-copy p{font-size:13px;line-height:1.8;color:#68786d;margin:0;}
+.product-feature{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:1px solid var(--line);border-radius:24px;background:#fff;margin-top:48px;}
+.product-art{min-height:390px;background:linear-gradient(145deg,#244b3c,#527b61);color:#f7f5ec;padding:35px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;}
+.product-art:before,.product-art:after{content:"";position:absolute;border:1px solid rgba(245,244,229,.16);border-radius:50%;width:360px;height:360px;right:-90px;top:-100px;}
+.product-art:after{width:250px;height:250px;right:-35px;top:-45px;}
+.product-disc{font-size:42px;color:#d5dfc9;margin-bottom:28px;position:relative;z-index:1;}
+.product-art-label{font-size:9px;letter-spacing:2.4px;color:#d5dfc9;position:relative;z-index:1;}
+.product-art-title{font:600 48px/1.05 Manrope,sans-serif;letter-spacing:-2px;margin:17px 0 30px;position:relative;z-index:1;}
+.product-art-title em{font-family:Georgia,serif;font-weight:400;color:#d5dfc9;}
+.product-wave{height:30px;display:flex;align-items:center;gap:5px;position:relative;z-index:1;}
+.product-wave i{display:block;width:3px;border-radius:4px;background:#d5dfc9;height:10px;opacity:.8;}
+.product-wave i:nth-child(3n){height:24px}.product-wave i:nth-child(2n){height:17px}.product-wave i:nth-child(5n){height:29px}
+.product-copy{padding:48px 44px;align-self:center;}
+.product-copy h3{font:700 30px Manrope,sans-serif;letter-spacing:-1px;color:#2f5748;margin:13px 0;}
+.product-copy ul{padding-left:19px;color:#607268;font-size:13px;line-height:2;margin:18px 0 25px;}
+.product-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+.product-status{display:inline-block;position:static;margin-top:24px;background:#f0f2eb;color:#718072;}
+@media(max-width:1000px){.service-grid{grid-template-columns:repeat(2,1fr)}.services-section,.products-section{padding:85px 6%;}}
+@media(max-width:700px){.service-grid{grid-template-columns:1fr}.product-feature{grid-template-columns:1fr}.product-art{min-height:310px}.product-copy{padding:35px 27px}.product-art-title{font-size:42px}}
