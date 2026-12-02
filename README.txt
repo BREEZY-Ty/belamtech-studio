@@ -19,7 +19,7 @@ BEFORE PUBLISHING
 1. Review the shared Quran Player privacy policy against every released app build, SDK, permission, data flow, audio host and Google Play Data safety form. It is a draft until verified.
 2. Add real Google Play links for each published reciter edition. Do not use placeholder links in a live listing.
 3. Confirm that every Quran Player edition using the shared policy has the same privacy practices. Apps with different SDKs or data flows need a separate disclosure or an updated policy.
-4. The public contact email is hello@belamtech.dev.
+4. The public contact email is info@belamtech.dev.
 
 EDITING
 - Homepage: index.html
