@@ -3,10 +3,10 @@ const $ = (id) => document.getElementById(id);
 const waForm = $("wa-form");
 if (waForm) waForm.addEventListener("submit", (e) => {
   e.preventDefault();
-  const phone = $("wa-phone").value.replace(/[\\s()+.-]/g, "");
+  const phone = $("wa-phone").value.replace(/[\s()+.-]/g, "");
   const message = $("wa-message").value.trim();
   const out = $("wa-result");
-  if (!/^\\d{8,15}$/.test(phone)) { out.textContent = "Enter 8–15 digits, including your country code. Example: 212612345678"; return; }
+  if (!/^\d{8,15}$/.test(phone)) { out.textContent = "Enter 8–15 digits, including your country code. Example: 212612345678"; return; }
   const url = `https://wa.me/${phone}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
   out.innerHTML = `<strong>Your WhatsApp link:</strong><br><a href="${url}" target="_blank" rel="noopener">${url}</a>`;
   const copy = document.createElement("button"); copy.className = "tool-action"; copy.type = "button"; copy.textContent = "Copy link";
@@ -22,7 +22,7 @@ if (seoForm) seoForm.addEventListener("submit", (e) => {
     [title.length >= 30 && title.length <= 60, `Title length: ${title.length} characters (aim for about 30–60).`],
     [desc.length >= 70 && desc.length <= 160, `Meta description: ${desc.length} characters (aim for about 70–160).`],
     [!!h1, h1 ? "Main H1 heading is provided." : "Add one clear main H1 heading."],
-    [/^https?:\\/\\//i.test(canonical), canonical ? "Canonical URL looks like an absolute URL." : "Add a canonical URL if this page should have a preferred address."]
+    [/^https?:\/\//i.test(canonical), canonical ? "Canonical URL looks like an absolute URL." : "Add a canonical URL if this page should have a preferred address."]
   ];
   $("seo-result").innerHTML = `<strong>On-page checklist</strong><div class="seo-checklist">${checks.map(([ok,msg])=>`<div class="seo-check ${ok?"good":"warn"}">${ok?"✓":"•"} ${msg}</div>`).join("")}</div><p class="tool-muted">These are basic checks only. Search visibility also depends on content quality, crawlability, performance and other factors.</p>`;
 });
