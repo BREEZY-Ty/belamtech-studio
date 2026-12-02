@@ -26,6 +26,4 @@ EDITING
 - Styles: styles.css
 - Navigation and Play links: script.js
 - Shared Quran Player privacy policy: privacy-policy.html
-
-
-Brand polish update: favicon files, apple-touch-icon, site.webmanifest, extracted Belamtech emblem, and refreshed responsive hero artwork using the existing logo. Contact email remains info@belamtech.dev.
+\nBrand reference update: header wordmark, office hero photograph crop, service ribbon, favicon and responsive styling.\n
